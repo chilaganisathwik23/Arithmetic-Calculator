@@ -1,0 +1,18 @@
+# Python
+arthemeticbackend/venv/
+__pycache__/
+*.pyc
+
+# React
+arithmetic-frontend/node_modules/
+arithmetic-frontend/dist/
+
+# Environment
+.env
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
